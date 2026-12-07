@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @1JayJo1
-- 🌱 I’m currently learning : Algebra and statistics.
+- 🌱 I’m currently learning : Computer systems.
 
 
 <!---
